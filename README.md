@@ -33,14 +33,14 @@ or alternatively
 ```bash
 npm run start
 ```
-Automatically launch the application on Android, iOS or browser, respectively.
+Automatically launch the application on Android, iOS or web browser, respectively.
 ```bash
 npm run android
 npm run ios
 npm run web
 ```
 
-### Eject from react-scripts
+### Eject from expo
 Eject from the `expo` development environment and gain complete control of the project configuration.
 ```bash
 npm run eject
